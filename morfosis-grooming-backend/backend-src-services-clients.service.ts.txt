@@ -1,0 +1,18 @@
+import { Injectable } from '@nestjs/common';
+import { InjectRepository } from '@nestjs/typeorm';
+import { Repository } from 'typeorm';
+import { Client } from '../entities/client.entity';
+
+@Injectable()
+export class ClientsService {
+  constructor(@InjectRepository(Client) private repo: Repository<Client>) {}
+
+  findAll() {
+    return this.repo.find({ relations: ['pets'] });
+  }
+
+  create(dto: any) {
+    const client = this.repo.create(dto);
+    return this.repo.save(client);
+  }
+}

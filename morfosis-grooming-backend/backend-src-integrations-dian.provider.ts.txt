@@ -1,0 +1,6 @@
+export class DianProvider {
+  async issue(inv: any) {
+    // Aquí se conecta con el proveedor autorizado DIAN
+    return { number: 'DIAN-PRUEBA-001', xmlUrl: 'https://ejemplo/xml', pdfUrl: 'https://ejemplo/pdf' };
+  }
+}

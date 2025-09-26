@@ -1,0 +1,17 @@
+import { Controller, Get, Post, Body } from '@nestjs/common';
+import { ClientsService } from '../services/clients.service';
+
+@Controller('clients')
+export class ClientsController {
+  constructor(private svc: ClientsService) {}
+
+  @Get()
+  findAll() {
+    return this.svc.findAll();
+  }
+
+  @Post()
+  create(@Body() dto: any) {
+    return this.svc.create(dto);
+  }
+}

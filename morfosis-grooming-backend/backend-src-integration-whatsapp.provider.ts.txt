@@ -1,0 +1,6 @@
+export class WhatsAppProvider {
+  async sendMessage(phone: string, text: string) {
+    // Aquí se conecta con WhatsApp Cloud API
+    return { ok: true };
+  }
+}

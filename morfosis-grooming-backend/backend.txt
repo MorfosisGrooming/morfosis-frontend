@@ -1,0 +1,27 @@
+backend/
+├─ src/
+│  ├─ main.ts
+│  ├─ app.module.ts
+│  ├─ entities/
+│  │  ├─ client.entity.ts
+│  │  ├─ pet.entity.ts
+│  │  ├─ appointment.entity.ts
+│  │  ├─ invoice.entity.ts
+│  │  └─ expense.entity.ts
+│  ├─ controllers/
+│  │  ├─ clients.controller.ts
+│  │  ├─ pets.controller.ts
+│  │  ├─ appointments.controller.ts
+│  │  ├─ invoices.controller.ts
+│  │  └─ finances.controller.ts
+│  ├─ services/
+│  │  ├─ clients.service.ts
+│  │  ├─ pets.service.ts
+│  │  ├─ appointments.service.ts
+│  │  ├─ invoices.service.ts
+│  │  └─ finances.service.ts
+│  └─ integrations/
+│     ├─ dian.provider.ts
+│     └─ whatsapp.provider.ts
+├─ package.json
+└─ tsconfig.json
